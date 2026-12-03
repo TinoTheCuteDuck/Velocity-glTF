@@ -1,0 +1,6 @@
+[submodule "lib/Velocity-Json"]
+	path = lib/Velocity-Json
+	url = git@github.com:TinoTheCuteDuck/Velocity-Json.git
+[submodule "lib/Velocity-Math"]
+	path = lib/Velocity-Math
+	url = git@github.com:TinoTheCuteDuck/Velocity-Math.git
